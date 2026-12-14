@@ -1,0 +1,18 @@
+{
+  "name": "Bread Studio — Конвертер изображений",
+  "short_name": "Конвертер",
+  "description": "Конвертер PNG, JPG, WebP, ICO и SVG.",
+  "start_url": "/breadconverter/",
+  "scope": "/breadconverter/",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/breadconverter/logo.png",
+      "sizes": "390x390",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
